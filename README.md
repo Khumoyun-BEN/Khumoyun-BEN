@@ -6,6 +6,10 @@
 </p>
 
 <p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=560&lines=Backend+%26+Web+Developer;MERN+Stack+Learner;PhD+Researcher+%40+Kookmin+University;Always+learning+something+new" alt="Typing SVG"/>
+</p>
+
+<p align="center">
   <a href="https://t.me/mirzo_aka">
     <img src="https://img.shields.io/badge/Telegram-@mirzo__aka-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/>
   </a>
